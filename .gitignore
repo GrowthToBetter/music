@@ -1,0 +1,28 @@
+# Dependencies & runtime artifacts
+node_modules/
+data/
+bin/
+*.log
+*.tmp
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+**/BuildSecrets.java
+
+# Android signing keys & release credentials
+*.jks
+*.keystore
+keystore.properties
+android-rust/release/
+
+# Android & Rust build outputs
+android-rust/build/
+android-rust/rust-core/target/
+*.apk
+*.aab
+*.idsig

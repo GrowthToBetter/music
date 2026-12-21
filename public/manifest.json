@@ -1,0 +1,19 @@
+{
+  "name": "LokalFM - Platform Musik Lokal",
+  "short_name": "LokalFM",
+  "description": "Platform musik pribadi 100% lokal dengan integrasi aplikasi Windows dan pemutaran latar belakang di HP.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0d0d0c",
+  "theme_color": "#0d0d0c",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
